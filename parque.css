@@ -40,8 +40,8 @@ body {
 }
 
 .logo {
-    width: 240px;
-    max-width: 85%;
+    width: 520px;
+    max-width: 100%;
 }
 
 
@@ -86,7 +86,7 @@ body {
 
 .card img {
     width: 100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 4 / 4;
     object-fit: cover;
 }
 
